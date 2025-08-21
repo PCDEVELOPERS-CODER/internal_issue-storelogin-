@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INTERNAL ISSUE APP TUTORIAL </title>
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #f0f4f8, #e6ecf0);
+      padding: 20px;
+      margin: 0;
+     box-sizing: border-box;
+    }
+
+    .tutorial-card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+      max-width: 750px;
+      margin: 0 auto;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 { text-align: center; font-size: 28px; color: #333; margin-bottom: 15px; }
+    h2 { font-size: 22px; margin-top: 20px; margin-bottom: 12px; color: #333; }
+    ul { padding-left: 20px; margin-bottom: 25px; }
+    ul li { margin-bottom: 10px; color: #444; line-height: 1.6; }
+
+    .feature {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 25px;
+      animation: fadeIn 0.6s ease;
+    }
+
+    .icon-img {
+      width: 80px;
+      height: auto;
+      margin-right: 15px;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .icon-img:hover { transform: scale(1.1); }
+
+    .description { flex-grow: 1; }
+    .description h3 {
+      margin: 0 0 6px 0;
+      font-size: 18px;
+      color: #222;
+    }
+    .description p {
+      margin: 0;
+      color: #555;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+
+    .center-button, .responsive-button-container {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .next-button, .next1-button {
+      color: white;
+      padding: 12px 30px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .next-button { background-color: #649ce6; }
+    .next-button:hover {
+      background-color: #649ce6;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    }
+
+    .next1-button { background-color: #438359; }
+    .next1-button:hover {
+      background-color: #3a754f;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    }
+
+    .page { display: none; opacity: 0; transition: opacity 0.4s ease; }
+    .active { display: block; opacity: 1; }
+
+    .page-indicator {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #666;
+      font-weight: 500;
+    }
+
+ .video-container {
+  width: 100%;
+  max-width: 360px; /* Adjust this for desired portrait width */
+  margin: auto;
+  padding: 0;
+}
+
+.video-container video {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+
+    @media (max-width: 600px) {
+      .tutorial-card { padding: 15px; }
+      h1 { font-size: 24px; }
+      h2 { font-size: 18px; }
+
+      .feature {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .icon-img {
+        margin: 0 0 10px 0;
+        width: 50px;
+      }
+
+      .description h3 { font-size: 16px; }
+      .description p { font-size: 14px; }
+
+      .next-button, .next1-button {
+        width: 100%;
+        font-size: 15px;
+      }
+
+      .responsive-button-container { text-align: center; }
+    }
+    @media (min-width: 768px) {
+  .video-container {
+    width: 50%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .video-container {
+    width: 40%;                                                  
+  }
+}
+
+  </style>   
+</head>
+<body>
+
+  <div class="tutorial-card">
+    <h1>INTERNAL ISSUE APP TUTORIAL 🙌</h1>
+
+    <!-- Page 1 -->
+    <div id="page1" class="page active">
+      <div class="center-button">
+        <button class="next-button" id="langToggle" onclick="toggleLanguage()">தமிழ்</button>
+      </div>
+
+     <div class="video-container">
+   <h1>         </h1>
+  <video controls>
+    <source src="storeincharge_login.mp4" type="video/mp4">
+  </video>
+</div>
+
+
+
+      <!-- English Notes -->
+      <div id="darEnglish">
+      
+   <CENTER><H2>"STORE INCHARGE LOGIN"</H2></CENTER>
+   <h2>LOGIN PAGE:</h2>
+<ul> 
+  <li>First, log in using your username and password by clicking the "ENTER" button. Make sure to turn on your location before logging into the app.</li>
+</ul>
+  
+<h2>MATERIAL PENDING(STORE GALLERY):</h2>
+<ul>
+  <li>On the material pending (store gallery) page, there are submmited details by site engineer.</li>
+  <li>You can see all materials details here</li>
+  <li>In this page,there is a icon">",click the icon to enter your deatils</li>
+  <li>Also,there is a button"ISSUED HISTORY" to see your submited history</li>
+</ul>
+
+<h2>MATERIAL ISSUE PAGE:</h2>
+<ul>
+  <li>On the Material issue page, there are multiple fields. The submit button will work only if at least four columns are filled.</li>
+  <li>In that page,there is a button"BACK" to return to the gallery page</li>
+<li>After adding all your material issue details, a button named "submit" will appear to allow you to go the gallery page again.</li>
+</ul>
+
+<h2>STORE HISTORY PAGE:</h2>
+<ul>
+  <li>On the store history page,you will see your submitted material details here.</li>
+  <li>Also there is a "BACK" button to return to gallery page </li>
+</ul>
+
+
+  </div>
+
+      <!-- Tamil Notes -->
+      <div id="darTamil" style="display: none;">
+        <div id="darTamil">
+
+<CENTER><H2>"STORE INCHARGE LOGIN"</H2></CENTER>
+        
+<h2>உள்நுழைவு பக்கம்:</h2>
+<ul> 
+  <li>முதலில், உங்கள் பயனர்பெயர் மற்றும் கடவுச்சொல்லை பயன்படுத்தி "ENTER" பொத்தானை அழுத்தி உள்நுழையவும். செயலியில் உள்நுழைவதற்கு முன் உங்கள் இருப்பிடத்தை (Location) இயக்கியிருப்பதை உறுதி செய்யவும்.</li>
+</ul>
+
+<h2>கேலரி பக்கம்:</h2>
+<ul>
+  <li>கேலரி திரையில் மேலே உள்ள <strong>"ADD"</strong> பொத்தானை அழுத்தி உங்கள் விவரங்களை உள்ளிடவும்.</li>
+  <li>கேலரி பக்கத்தில், நீங்கள் உள்ளிட்ட அனைத்து விவரங்களையும் காணலாம்.</li>
+</ul>
+
+<h2>உள் பொருட்கள் பக்கம்:</h2>
+<ul>
+  <li>உள் பொருட்கள் இண்டென்ட் (Internal material indent) பக்கத்தில் பல புலங்கள் (fields) உள்ளன. குறைந்தபட்சம் நான்கு புலங்கள் நிரப்பப்பட்டால் மட்டுமே சமர்ப்பி (submit) பொத்தானை பயன்படுத்தலாம்.</li>
+  <li>அனைத்து புலங்களையும் நிரப்பியதும், உங்கள் விவரங்களை சேர்க்க "+" ஐகான் தோன்றும்.</li>
+  <li>இந்த பக்கத்தில் நீங்கள் பல உள் பொருட்களின் விவரங்களை சேர்க்கலாம்.</li>
+  <li>அனைத்து பொருட்கள் விவரங்களை உள்ளிட்ட பிறகு, "submit" எனும் பொத்தானை அழுத்தி மீண்டும் கேலரி பக்கத்திற்கு செல்லலாம்.</li>
+</ul>
+
+<CENTER><H2>"STORE TO SITE LOGIN"</H2></CENTER>
+
+<h2>உள்நுழைவு பக்கம்:</h2>
+<ul> 
+  <li>முதலில், உங்கள் பயனர்பெயர் மற்றும் கடவுச்சொல்லை பயன்படுத்தி "ENTER" பொத்தானை அழுத்தி உள்நுழையவும். செயலியில் உள்நுழைவதற்கு முன் உங்கள் இருப்பிடத்தை (Location) இயக்கியிருப்பதை உறுதி செய்யவும்.</li>
+</ul>
+  
+<h2>பொருட்கள் நிலுவை (ஸ்டோர் கேலரி):</h2>
+<ul>
+  <li>பொருட்கள் நிலுவை (store gallery) பக்கத்தில், தள பொறியாளர் (site engineer) சமர்ப்பித்த விவரங்கள் காணப்படும்.</li>
+  <li>அனைத்து பொருட்களின் விவரங்களையும் இங்கு பார்க்கலாம்.</li>
+  <li>இந்த பக்கத்தில் ">" என்ற ஐகான் இருக்கும், அதனை அழுத்தி உங்கள் விவரங்களை உள்ளிடலாம்.</li>
+  <li>மேலும், "ISSUED HISTORY" எனும் பொத்தானை அழுத்தி, நீங்கள் முன்பு சமர்ப்பித்த வரலாற்றை (history) பார்க்கலாம்.</li>
+</ul>
+
+<h2>பொருட்கள் வழங்கும் பக்கம்:</h2>
+<ul>
+  <li>பொருட்கள் வழங்கும் (Material issue) பக்கத்தில் பல புலங்கள் (fields) உள்ளன. குறைந்தபட்சம் நான்கு புலங்கள் நிரப்பப்பட்டால் மட்டுமே submit பொத்தானை பயன்படுத்தலாம்.</li>
+  <li>அந்த பக்கத்தில், "BACK" எனும் பொத்தானை அழுத்தி மீண்டும் கேலரி பக்கத்திற்கு திரும்பலாம்.</li>
+  <li>அனைத்து பொருட்கள் விவரங்களை உள்ளிட்ட பிறகு, "submit" எனும் பொத்தானை அழுத்தி மீண்டும் கேலரி பக்கத்திற்கு செல்லலாம்.</li>
+</ul>
+
+<h2>ஸ்டோர் வரலாறு பக்கம்:</h2>
+<ul>
+  <li>ஸ்டோர் வரலாறு (Store history) பக்கத்தில், நீங்கள் சமர்ப்பித்த பொருட்களின் விவரங்கள் காணப்படும்.</li>
+  <li>மேலும், "BACK" எனும் பொத்தானை அழுத்தி மீண்டும் கேலரி பக்கத்திற்கு செல்லலாம்.</li>
+</ul>
+
+
+</div>      
+ </div>
+
+      
+
+      <!-- Right aligned next button -->
+      <div class="responsive-button-container">
+        <button class="next1-button" onclick="showPage(2)">Go to Page 2</button>
+      </div>
+
+      <div class="page-indicator" id="pageIndicator">Page 1 of 2</div>
+    </div>
+
+    <!-- Page 2 -->
+    <div id="page2" class="page">
+         <div class="feature"><img src="WhatsApp.svg.webp" class="icon-img" alt="WhatsApp Icon"><div class="description">
+        <h3>WhatsApp Icon</h3><p>Tap this icon to send a quick message or chat with support.</p></div></div>
+
+        <div class="feature"><img src="callimage.png" class="icon-img" alt="Call Icon"><div class="description">
+        <h3>Call Icon</h3><p>Tap this icon to make a call to HR for any queries.</p></div></div>
+
+         <div class="feature"><img src="login.png" class="icon-img" alt="History Icon"><div class="description">
+         <h3>Login Button </h3><p>Given your username and password before enter "login" button ,to access the app with your credentials..</p></div></div>
+
+        <div class="feature"><img src="add.png" class="icon-img" alt="Add Icon"><div class="description">
+        <h3>Add Button</h3><p>Press this button  to add your details</p></div></div>
+
+        <div class="feature"><img src="back.png" class="icon-img" alt="Approve Icon"><div class="description">
+        <h3>Back Button</h3><p>use this button to back from current page.</p></div></div>
+
+
+        <div class="feature"><img src="plus.png" class="icon-img" alt="Submit Icon"><div class="description">
+        <h3>Plus icon</h3><p>Tap this to add your Atr CLs/Dmr details using this</p></div></div>
+
+       <div class="feature"><img src="wrong.png" class="icon-img" alt="Submit Icon"><div class="description">
+        <h3>Wrong icon</h3><p>Tap this to remove your Atr CLs/Dmr details using this</p></div></div>
+
+
+     
+        
+        
+ 
+         <div class="feature"><img src="sub.png" class="icon-img" alt="Submit Icon"><div class="description">
+        <h3>Submit Button</h3><p>Tap this to submit your filled your material details  </p></div></div>
+
+        
+
+
+
+
+      <div class="center-button">                                 
+        <button class="next-button" onclick="showPage(1)">Back to Page 1</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showPage(pageNumber) {
+      const pages = document.querySelectorAll('.page');
+      pages.forEach(p => p.classList.remove('active'));
+      const nextPage = document.getElementById("page" + pageNumber);
+      nextPage.classList.add('active');
+      nextPage.scrollIntoView({ behavior: 'smooth' });
+      document.getElementById("pageIndicator").innerText = `Page ${pageNumber} of ${pages.length}`;
+    }
+
+    let isTamil = false;
+    function toggleLanguage() {
+      isTamil = !isTamil;
+      document.getElementById("darEnglish").style.display = isTamil ? "none" : "block";
+      document.getElementById("darTamil").style.display = isTamil ? "block" : "none";
+      document.getElementById("langToggle").innerText = isTamil ? "English" : " தமிழ்";
+    }
+  </script>
+
+           </body>
+</html>
